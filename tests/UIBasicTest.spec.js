@@ -1,7 +1,5 @@
 const { test, expect } = require('@playwright/test');
-//new branch changes
-//browser in curly braces is pw fixture
-//test.only will run only 1 testcase
+
 test('browser Testcase', async ({ page }) => {
     await page.goto('https://www.rahulshettyacademy.com/loginpagePractise/');
 

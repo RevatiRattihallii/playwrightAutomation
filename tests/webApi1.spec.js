@@ -43,6 +43,15 @@ test.beforeAll(async () => {
 
 })
 
+
+    const orderResponseJsonNew_Response= await orderResponse.json();
+    // to get the exact orderID, take the response and place it onlinejson editor. get the ttree view.
+    orderID = orderResponseJsonNew_Response.orders[2];
+    console.log(orderID);
+
+
+})
+
 test('browser Testcase', async ({ page }) => {
 
     page.addInitScript(value => {
