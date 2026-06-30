@@ -4,9 +4,7 @@ test('Validtions and window popup, iframes', async ({ page }) => {
 
 
     await page.goto('https://rahulshettyacademy.com/AutomationPractice/');
-    // await page.goto('https://google.com');
-    // await page.goBack(); //go back to rahul academey
-    // await page.goForward(); // go to google   
+
     await page.locator("[value='Show']").click();
     const box = page.locator("[placeholder='Hide/Show Example']");
     await expect(box).toBeVisible();

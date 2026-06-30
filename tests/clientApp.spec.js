@@ -1,7 +1,6 @@
 const {test, expect}=require('@playwright/test');
 
-//browser in curly braces is pw fixture
-//test.only will run only 1 testcase
+
 test('browser Testcase', async({page})=>
 {
     await page.goto('https://rahulshettyacademy.com/client');
